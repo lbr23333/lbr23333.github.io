@@ -1,8 +1,12 @@
 ---
 title: "AdS/CFT user guide"
 description: "An introduction to Holographic"
+ShowToc : true
+TocOpen : true
 ---
 {{< progress read="200" total="328" >}}
+
+后面的章节应该不会再看了，除非后面有用到，说实话，看下来的感受是不太相信 AdS/CFT 能够对真实世界进行解释的...不过前面看起来还是很流畅的。总体来说是本好书。
 
 ## Introduction
 ### Overview of AdS/CFT
